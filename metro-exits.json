@@ -1,0 +1,308 @@
+{
+  "dataset": "huaqiangbei-metro-exits-2026",
+  "version": "2026.12.17",
+  "last_checked": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Huaqiangbei Map (https://huaqiangbeimap.com)",
+  "website": "https://huaqiangbeimap.com/huaqiangbei-metro-exits",
+  "api_and_mcp": "https://mcp.huaqiangbeimap.com/",
+  "stations": [
+    {
+      "id": "huaqiang-road",
+      "station_en": "Huaqiang Road",
+      "station_zh": "华强路",
+      "lines": [
+        "Line 1"
+      ],
+      "position": "South end of Huaqiang North Road, under Shennan Middle Road",
+      "listed_exits": [
+        {
+          "exit": "Exit A",
+          "buildings": [
+            "SEG Plaza / SEG Electronics Market (赛格广场 / 赛格电子市场)",
+            "Baohua Building / SEG Phase 2 & SEG Comm (宝华大厦)"
+          ],
+          "where_it_puts_you": "South end of Huaqiang North Road, under Shennan Road (~1-3 min walk to SEG & Baohua; ~600 m walk across Shennan Rd to Feiyang)."
+        }
+      ],
+      "nearby_unconfirmed_exit_buildings": [
+        "Duhui Electronics City (都会电子城, Zhonghang Rd 2) & New Asia Electronics Mall (新亚洲电子商城, Zhonghang Rd 8/18): west corridor; exact fastest exit letter not yet confirmed on foot."
+      ]
+    },
+    {
+      "id": "huaqiang-north",
+      "station_en": "Huaqiang North",
+      "station_zh": "华强北",
+      "lines": [
+        "Line 2",
+        "Line 7"
+      ],
+      "position": "Under Huaqiang North pedestrian street, ~200 m north of Huaqiang Road station",
+      "listed_exits": [
+        {
+          "exit": "Exit D1 or E2",
+          "buildings": [
+            "Huaqiang Electronics World (华强电子世界)",
+            "Baohua Building (宝华大厦, via D1)"
+          ],
+          "where_it_puts_you": "Mid-south pedestrian strip opposite SEG Plaza."
+        },
+        {
+          "exit": "Exit E2",
+          "buildings": [
+            "Modern Window Digital Plaza & 5F Huaqiangbei Museum (现代之窗数码广场 / 华强北博物馆)"
+          ],
+          "where_it_puts_you": "East side of Huaqiang North Road at #1058, directly outside Modern Window (2F-3F used cameras/CCD, 5F Museum)."
+        },
+        {
+          "exit": "Exit E1 or E2",
+          "buildings": [
+            "Longsheng Accessories City (龙胜配件城)"
+          ],
+          "where_it_puts_you": "Walk ~2-3 min east onto Huafa North Road (#1-5) for wholesale phone cases, films & earbuds."
+        },
+        {
+          "exit": "Exit B",
+          "buildings": [
+            "Yuanwang Digital Mall (远望数码城)",
+            "Manha Commercial Plaza (曼哈商业广场: AI, Robots & Drones)"
+          ],
+          "where_it_puts_you": "Northern pedestrian stretch past Zhenhua Road (#2006 Yuanwang, then #2022 Manha)."
+        }
+      ],
+      "nearby_unconfirmed_exit_buildings": [
+        "New Asia Electronics Mall (新亚洲电子商城): west on Zhonghang Rd 8/18; exact exit not confirmed.",
+        "Mingtong Digital City (明通数码城): pivoted to imported cosmetics (not electronics); exact exit not confirmed."
+      ]
+    },
+    {
+      "id": "huaqiang-south",
+      "station_en": "Huaqiang South",
+      "station_zh": "华强南",
+      "lines": [
+        "Line 7",
+        "Line 11"
+      ],
+      "position": "South of Shennan Middle Road, serving the Huaqiang South used-phone & repair district",
+      "listed_exits": [
+        {
+          "exit": "Exit F",
+          "buildings": [
+            "Feiyang Times Building (飞扬时代大厦)"
+          ],
+          "where_it_puts_you": "Direct Huaqiang South approach (~200 m walk to Feiyang Times Building; remember used-iPhone floors open after 14:00)."
+        }
+      ],
+      "nearby_unconfirmed_exit_buildings": []
+    }
+  ],
+  "building_exits": [
+    {
+      "building_id": "seg",
+      "en": "SEG Electronics Market",
+      "zh": "赛格电子市场",
+      "amap_paste_zh": "赛格广场",
+      "metro": {
+        "station_en": "Huaqiang Road",
+        "station_zh": "华强路",
+        "lines": [
+          "Line 1"
+        ],
+        "exit": "Exit A",
+        "exit_confirmed": true,
+        "walk_note": "South end of Huaqiang North Road, under Shennan Road (~1-2 min walk into SEG Plaza podium). Huaqiang North (Lines 2 & 7) is ~200 m north."
+      },
+      "guide_url": "https://huaqiangbeimap.com/seg-electronics-market"
+    },
+    {
+      "building_id": "hqew",
+      "en": "Huaqiang Electronics World",
+      "zh": "华强电子世界",
+      "amap_paste_zh": "华强电子世界",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit D1 or E2",
+        "exit_confirmed": true,
+        "walk_note": "West side of Huaqiang North Road, directly across the pedestrian street from SEG Plaza. Huaqiang Road (Line 1) is also a short walk from the south end."
+      },
+      "guide_url": "https://huaqiangbeimap.com/huaqiang-electronics-world"
+    },
+    {
+      "building_id": "yuanwang",
+      "en": "Yuanwang Digital Mall",
+      "zh": "远望数码城",
+      "amap_paste_zh": "远望数码城",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit B",
+        "exit_confirmed": true,
+        "walk_note": "North of Zhenhua Road along Huaqiang North Road; follow Chinese exit signs (远望数码城) inside Huaqiang North station."
+      },
+      "guide_url": "https://huaqiangbeimap.com/yuanwang-digital-mall"
+    },
+    {
+      "building_id": "manha",
+      "en": "Manha Commercial Plaza",
+      "zh": "曼哈商业广场",
+      "amap_paste_zh": "曼哈商业广场",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit B",
+        "exit_confirmed": true,
+        "walk_note": "Northern stretch of Huaqiang North pedestrian street (~2-3 min north of Huaqiang North Exit B past Yuanwang)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-manha"
+    },
+    {
+      "building_id": "modernwindow",
+      "en": "Modern Window Digital Plaza & HQB Museum",
+      "zh": "现代之窗数码广场",
+      "amap_paste_zh": "现代之窗大厦",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit E2",
+        "exit_confirmed": true,
+        "walk_note": "Direct access outside Huaqiang North station Exit E2 on the east side of Huaqiang North Road (south of Zhenhua Road)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-modernwindow"
+    },
+    {
+      "building_id": "longsheng",
+      "en": "Longsheng Accessories City",
+      "zh": "龙胜配件城",
+      "amap_paste_zh": "龙胜配件城",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit E1 or E2",
+        "exit_confirmed": true,
+        "walk_note": "Exit E1 or E2 at Huaqiang North station and walk ~2-3 min east onto Huafa North Road."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-longsheng"
+    },
+    {
+      "building_id": "baohua",
+      "en": "Baohua Building (SEG Phase 2 & SEG Comm)",
+      "zh": "宝华大厦",
+      "amap_paste_zh": "宝华大厦",
+      "metro": {
+        "station_en": "Huaqiang Road",
+        "station_zh": "华强路",
+        "lines": [
+          "Line 1",
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Line 1 Exit A (or Lines 2 & 7 Exit D1)",
+        "exit_confirmed": true,
+        "walk_note": "Directly north of SEG Plaza on the east side of Huaqiang North Road (~2-3 min from Line 1 Exit A, or south from Huaqiang North Exit D1)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/seg-electronics-market"
+    },
+    {
+      "building_id": "feiyang",
+      "en": "Feiyang Times Building",
+      "zh": "飞扬时代大厦",
+      "amap_paste_zh": "飞扬时代大厦",
+      "metro": {
+        "station_en": "Huaqiang South",
+        "station_zh": "华强南",
+        "lines": [
+          "Line 7",
+          "Line 11",
+          "Line 1"
+        ],
+        "exit": "Exit F (Huaqiang South, Lines 7 & 11)",
+        "exit_confirmed": true,
+        "walk_note": "Exit F at Huaqiang South station (Lines 7 & 11) is ~200 m walk to Feiyang Times Building; Huaqiang Road (Line 1, Exit A) is ~600 m north-west across Shennan Road."
+      },
+      "guide_url": "https://huaqiangbeimap.com/huaqiangbei-second-hand-iphone"
+    },
+    {
+      "building_id": "newasia",
+      "en": "New Asia Electronics Mall",
+      "zh": "新亚洲电子商城",
+      "amap_paste_zh": "新亚洲电子商城",
+      "metro": {
+        "station_en": "Huaqiang North / Huaqiang Road",
+        "station_zh": "华强北 / 华强路",
+        "lines": [
+          "Line 1",
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Not confirmed",
+        "exit_confirmed": false,
+        "walk_note": "West side along Zhonghang Road (8 & 18), one block west of Huaqiang North Road. Exact fastest metro exit letter is not yet field-measured: paste 新亚洲电子商城 into Amap."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-newasia"
+    },
+    {
+      "building_id": "duhui",
+      "en": "Duhui Electronics City",
+      "zh": "都会电子城",
+      "amap_paste_zh": "都会电子城",
+      "metro": {
+        "station_en": "Huaqiang Road / Huaqiang North",
+        "station_zh": "华强路 / 华强北",
+        "lines": [
+          "Line 1",
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Not confirmed",
+        "exit_confirmed": false,
+        "walk_note": "Zhonghang Road 2 (west of Huaqiang Electronics World, north of Huaqiang Road Line 1). Exact exit letter & walk minutes are not yet field-measured: paste 都会电子城 into Amap."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-duhui"
+    },
+    {
+      "building_id": "mingtong",
+      "en": "Mingtong Digital City (Pivoted to Cosmetics)",
+      "zh": "明通数码城",
+      "amap_paste_zh": "明通数码城",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Not confirmed",
+        "exit_confirmed": false,
+        "walk_note": "North-east corner near Zhenhua Road & Huafa North Road; exact metro exit not confirmed (do not walk here for electronics)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-mingtong"
+    }
+  ],
+  "navigation_tips": [
+    "Shenzhen Metro exit boards list nearby buildings in Chinese characters (e.g. 赛格广场, 华强电子世界, 现代之窗, 远望数码城, 飞扬时代大厦) rather than English: match the characters directly.",
+    "Three stations serve the district: Huaqiang Road (Line 1) at the south end, Huaqiang North (Lines 2 & 7) under the pedestrian spine, and Huaqiang South (Lines 7 & 11, Exit F) for Feiyang Times Building.",
+    "Inside mainland China, paste the Chinese building name into AMap Global (高德地图) rather than Google Maps."
+  ]
+}

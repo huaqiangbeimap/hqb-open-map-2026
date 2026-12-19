@@ -1,0 +1,426 @@
+{
+  "dataset": "huaqiangbei-electronics-markets-2026",
+  "version": "2026.12.17",
+  "last_checked": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Huaqiangbei Map (https://huaqiangbeimap.com)",
+  "website": "https://huaqiangbeimap.com/",
+  "api_and_mcp": "https://mcp.huaqiangbeimap.com/",
+  "editorial_policy": "Buildings, floor tables, Chinese Amap names, and metro exits come from published sources checked on huaqiangbeimap.com. Mingtong Digital City (pivoted to cosmetics) is separated into non_electronics_warnings so electronics searches stay clean. Unconfirmed sub-floors/exits are marked honestly rather than guessed; live stock and unverified building hours are never fabricated.",
+  "active_market_count": 10,
+  "pivoted_non_electronics_count": 1,
+  "markets": [
+    {
+      "id": "seg",
+      "order": 1,
+      "en": "SEG Electronics Market",
+      "zh": "赛格电子市场",
+      "alt": "SEG Plaza 赛格广场",
+      "amap_zh": "赛格广场",
+      "amap_market_zh": "赛格电子市场",
+      "cats": [
+        "components",
+        "modules",
+        "ai_robots",
+        "tools",
+        "led",
+        "pc",
+        "gadgets"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "The flagship maker & component market: passive parts, ICs, connectors, dev boards, sensors, tools and LEDs on 1F-2F, spot DDR4/DDR5 RAM, SSDs & PC DIY hardware on 3F/5F-6F, AI hardware counters, and networking/CCTV/AV upstairs.",
+      "floors": "Podium floors 1F-10F of SEG Plaza (Huaqiang N Rd 1002). 1F-2F components & ICs (2F has a few small FPV drone parts stalls, confirm on site); 3F DDR4/DDR5 RAM, SSD & PC DIY price benchmark; 4F branded tech & AI hardware; 5F-6F PC DIY & peripherals (2026 reporting notes the former 5F robot strip largely shifted to Manha 2F Global Robot Center); 7F-10F networking, security & AV. Eligible invoiced retail stores participate in Shenzhen's 9% departure tax-refund network.",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang Road",
+        "station_zh": "华强路",
+        "lines": [
+          "Line 1"
+        ],
+        "exit": "Exit A",
+        "exit_confirmed": true,
+        "walk_note": "South end of Huaqiang North Road, under Shennan Road (~1-2 min walk into SEG Plaza podium). Huaqiang North (Lines 2 & 7) is ~200 m north."
+      },
+      "guide_url": "https://huaqiangbeimap.com/seg-electronics-market",
+      "cautions": [
+        "Bring exact part numbers and package codes (e.g. STM32F103C8T6, LQFP48) rather than general descriptions.",
+        "For full FPV drone builds, SEG 2F has only a few small stalls: Taobao often stocks broader FPV parts; go to Manha Plaza for complete drones & robotics.",
+        "Ask for single-piece vs. full-reel/tray pricing, inspect high-demand ICs for remarking, and compare 2-3 counters."
+      ],
+      "kw": "seg segplaza saige resistor capacitor chip arduino esp32 raspberry soldering multimeter cctv network av ddr4 ddr5 ram ssd fpv mini homelab"
+    },
+    {
+      "id": "hqew",
+      "order": 2,
+      "en": "Huaqiang Electronics World",
+      "zh": "华强电子世界",
+      "alt": "Main Store Bldgs 1-3 & Store 2 Showcase",
+      "amap_zh": "华强电子世界",
+      "amap_market_zh": "华强电子世界",
+      "cats": [
+        "components",
+        "modules",
+        "ai_robots",
+        "pc",
+        "gadgets"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Components and storage/memory ICs on the lower floors, computers, second-hand laptops and LCD panels in the Main Store, plus an upgraded immersive Store 2 showcasing AI glasses, companion robots and 'AI Eight Steeds' hardware on 2F.",
+      "floors": "Main Store (Buildings 1-3, Huaqiang N Rd 1001-1015, opposite SEG): 1F-2F components (2F adds storage/memory/flash ICs), 3F computers, 4F used laptops & parts, 5F LCD panels (6F storage). Store 2 (renovated immersive mall further north): 1F B2B components, 2F AI smart glasses, companion robots & maker modules, 3F drone training & PCs. Eligible retail stores participate in Shenzhen's 9% departure tax-refund scheme.",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit D1 or E2",
+        "exit_confirmed": true,
+        "walk_note": "West side of Huaqiang North Road, directly across the pedestrian street from SEG Plaza. Huaqiang Road (Line 1) is also a short walk from the south end."
+      },
+      "guide_url": "https://huaqiangbeimap.com/huaqiang-electronics-world",
+      "cautions": [
+        "Confirm whether a stall number is in the Main Store (Buildings 1-3) or Store 2 in Huaqiang Plaza further north.",
+        "Test AI translation glasses live for latency and mic clarity before buying (online return rates are high).",
+        "For 5F LCD panels, match the exact back-label model/pin count; for 4F used laptops, verify BIOS CPU/RAM, battery health, ports & dead pixels."
+      ],
+      "kw": "huaqiang world hqew huaqiangdianzishijie lcd screen panel laptop notebook used storage ic memory flash gadget aiglasses smartglasses robot"
+    },
+    {
+      "id": "yuanwang",
+      "order": 3,
+      "en": "Yuanwang Digital Mall",
+      "zh": "远望数码城",
+      "alt": "Huaqiang N Rd 2006",
+      "amap_zh": "远望数码城",
+      "amap_market_zh": "远望数码城",
+      "cats": [
+        "phones",
+        "used"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Transparent pricing benchmark for factory-sealed new smartphones (3F) plus street-level phone cases, screen protectors, chargers, cables, quick repairs and a smaller selection of refurbished/second-hand phones and tablets (1F-2F).",
+      "floors": "Huaqiang North Rd 2006 (Hualianfa Complex). 1F phone accessories, cases, films & quick repairs (retail at front, wholesale towards back); 2F shifting accessory/device counters (confirm on site); 3F factory-sealed new Chinese-brand & mainstream phone wholesale benchmark.",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit B",
+        "exit_confirmed": true,
+        "walk_note": "North of Zhenhua Road along Huaqiang North Road; follow Chinese exit signs (远望数码城) inside Huaqiang North station."
+      },
+      "guide_url": "https://huaqiangbeimap.com/yuanwang-digital-mall",
+      "cautions": [
+        "Lower risk and more transparent baseline for casual buyers than south-side grey-market towers; dedicated used-iPhone wholesale concentrates at Feiyang Times.",
+        "For chargers/power banks, verify real output ratings and printed Wh/mAh airline markings; avoid counterfeit branded goods.",
+        "For 3F new Chinese-brand phones, verify international 4G/5G bands, eSIM support, and China-ROM restrictions before paying."
+      ],
+      "kw": "yuanwang phone case screen protector film charger cable repair xiaomi oppo vivo honor huawei sealed smartphone wholesale"
+    },
+    {
+      "id": "manha",
+      "order": 4,
+      "en": "Manha Commercial Plaza",
+      "zh": "曼哈商业广场",
+      "alt": "Global Robot & Low-Altitude Drone Center",
+      "amap_zh": "曼哈商业广场",
+      "amap_market_zh": "曼哈数码广场",
+      "cats": [
+        "ai_robots",
+        "gadgets",
+        "phones"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Huaqiangbei's 2025-2026 flagship hub for humanoid & companion robots, AI hardware showrooms and complete low-altitude drones: 1F Global AI showroom (incl. Unitree robot displays), 2F Global Robot Selection Center & Low-Altitude Drone Selection Center, plus smart digital accessories.",
+      "floors": "Huaqiang North Rd 2022 (near Zhenxing Rd). 1F Global AI flagship showroom (humanoid & quadruped robot displays); 2F Global Robot Selection Center (8 zones covering service, consumer, industrial & drone tech: succeeding SEG 5F's former robot strip) & Low-Altitude Drone Equipment Selection Center (2A drone base); 2F-5F smart digital & mobile accessories. Confirm walk-in vs. B2B appointment rules for individual showrooms on site.",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit B",
+        "exit_confirmed": true,
+        "walk_note": "Northern stretch of Huaqiang North pedestrian street (~2-3 min north of Huaqiang North Exit B past Yuanwang)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-manha",
+      "cautions": [
+        "Best stop for complete drones, robotics demos, and AI hardware scouting; for loose DIY FPV racing parts, online orders (Taobao) still beat walk-in stalls.",
+        "Check airline lithium-battery rules (carry-on only, <=100 Wh) and export compliance before buying complete drones or robot battery packs."
+      ],
+      "kw": "manha manhashangyeguangchang robot robotics humanoid unitree quadruped robodog drone uav quadcopter lowaltitude ai aiglasses smartgadget 曼哈 机器人 机器狗 宇树 无人机"
+    },
+    {
+      "id": "modernwindow",
+      "order": 5,
+      "en": "Modern Window Digital Plaza & HQB Museum",
+      "zh": "现代之窗数码广场",
+      "alt": "5F Huaqiangbei Museum 华强北博物馆",
+      "amap_zh": "现代之窗大厦",
+      "amap_market_zh": "现代之窗数码广场",
+      "cats": [
+        "cameras_ccd",
+        "gadgets"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Shenzhen's top hub for second-hand DSLR and mirrorless cameras, lenses, film cameras, retro CCD digicams and camera repairs (2F-3F), topped by the free public Huaqiangbei Museum on 5F.",
+      "floors": "Huaqiang North Rd 1058 (Guangbo Modern Window Building). 2F-3F dozens of clearly priced second-hand camera, lens, vintage film & retro CCD shops plus repair/trade-in counters; 5F free public Huaqiangbei Museum (listed Tue-Sun 10:00-18:00, last entry 17:30, closed Mondays: check latest official open/exhibition notice before visiting).",
+      "typical_hours": "Daytime trade (2F-3F camera shops active late morning to early evening, weekday 10:30-18:00 CST best window; 5F public Huaqiangbei Museum lists Tue-Sun 10:00-18:00, last entry 17:30: confirm latest open notice before visiting).",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit E2",
+        "exit_confirmed": true,
+        "walk_note": "Direct access outside Huaqiang North station Exit E2 on the east side of Huaqiang North Road (south of Zhenhua Road)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-modernwindow",
+      "cautions": [
+        "Popular Canon/Sony retro CCD compacts carry tourist markups (often ¥2,000+); verify real CCD characteristics (white flash tube, mechanical lens cover blades, no fake '48MP/64MP' webcam sensor interpolation).",
+        "Insert an SD card, shoot test frames at max zoom, inspect sensor/lens fungus with a phone flashlight, and confirm shop warranty on WeChat before paying.",
+        "5F Huaqiangbei Museum had temporary exhibition transitions in late 2026: check its official announcement before making a museum-only trip."
+      ],
+      "kw": "modernwindow xiandaizhichuang camera cameras ccd digicam dslr mirrorless lens lenses film vintage canon nikon sony fujifilm museum huaqiangbeimuseum 现代之窗 华强北博物馆 二手相机 复古相机 镜头 胶片机 博物馆"
+    },
+    {
+      "id": "longsheng",
+      "order": 6,
+      "en": "Longsheng Accessories City",
+      "zh": "龙胜配件城",
+      "alt": "Huafa North Rd Wholesale Hub",
+      "amap_zh": "龙胜配件城",
+      "amap_market_zh": "龙胜手机配件城",
+      "cats": [
+        "phones",
+        "gadgets"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "High-volume source wholesale market for phone cases, tempered-glass screen protectors, MagSafe/GaN chargers, cables, smartwatch straps, high-speed hair dryers and white-label TWS Bluetooth earbuds.",
+      "floors": "Huafa North Rd 1-5 (just east of Huaqiang North pedestrian street). Multi-wing wholesale floors (especially CD Wing 1F & upper levels) packed with factory-direct phone case, glass film, charging cable, watch band & TWS earbud stalls.",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Exit E1 or E2",
+        "exit_confirmed": true,
+        "walk_note": "Exit E1 or E2 at Huaqiang North station and walk ~2-3 min east onto Huafa North Road."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-longsheng",
+      "cautions": [
+        "Replaces Mingtong (now cosmetics) as a primary stop for phone cases, tempered glass and mobile accessories alongside Yuanwang 1F and Baohua.",
+        "Test MagSafe magnet strength and hinge build in person, but skip counterfeit 'AAA' Apple-logo earbuds or chargers (poor audio and customs seizure risk)."
+      ],
+      "kw": "longsheng longshengpeijiancheng case cases cover film temperedglass protector magsafe gan charger cable strap watchband earbuds tws bluetooth wholesale 龙胜 龙胜配件城 手机壳 钢化膜 贴膜 表带 蓝牙耳机"
+    },
+    {
+      "id": "baohua",
+      "order": 7,
+      "en": "Baohua Building (SEG Phase 2 & SEG Comm)",
+      "zh": "宝华大厦",
+      "alt": "SEG Phase 2 & SEG Communication 赛格通信",
+      "amap_zh": "宝华大厦",
+      "amap_market_zh": "赛格通信市场",
+      "cats": [
+        "phones",
+        "pc",
+        "gadgets"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Verified active 1F-4F electronics & mobile-accessory podium at Huaqiang North Rd 1016, operating jointly as SEG Electronics Market Phase 2 and a core wing of SEG Communication Market: phone cases, films, wearables, 3C digital products and PC peripherals.",
+      "floors": "Huaqiang North Rd 1016 (directly north of SEG Plaza). 1F-4F active retail & wholesale stalls for mobile accessories, 3C digital gear, smartwatch/earbud accessories & computer peripherals; 5F+ offices and brand service centers.",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang Road",
+        "station_zh": "华强路",
+        "lines": [
+          "Line 1",
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Line 1 Exit A (or Lines 2 & 7 Exit D1)",
+        "exit_confirmed": true,
+        "walk_note": "Directly north of SEG Plaza on the east side of Huaqiang North Road (~2-3 min from Line 1 Exit A, or south from Huaqiang North Exit D1)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/seg-electronics-market",
+      "cautions": [
+        "Do not confuse SEG Plaza (component/PC tower at #1002) with SEG Communication Market wings (Baohua/Kangle next door north for mobile & wearable accessories)."
+      ],
+      "kw": "baohua segcomm segcommunication phase computer digital pc peripheral 3c phone accessory smartwatch wearable 宝华 赛格通信"
+    },
+    {
+      "id": "feiyang",
+      "order": 8,
+      "en": "Feiyang Times Building",
+      "zh": "飞扬时代大厦",
+      "alt": "Huaqiang South Used Apple Hub",
+      "amap_zh": "飞扬时代大厦",
+      "amap_market_zh": "飞扬时代大厦",
+      "cats": [
+        "used",
+        "phones"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Shenzhen's main wholesale & trade hub for second-hand iPhones and phone repair parts in Huaqiang South: 1F-2F parts/accessories/repairs, 3F domestic & mixed used iPhones, 4F Western/HK spec used iPhones (afternoon market opening after 14:00).",
+      "floors": "Huafa South Rd (south of Shennan Middle Rd). 1F-2F phone accessories, repair parts & earbuds; 3F active second-hand iPhone wholesale counters; 4F Western/HK spec used iPhones & Androids (highlighted in May 2025 Financial Times reporting on locked/stolen phones mixed with legal trade-ins: confirm current 4F casual walk-in access on site). Stalls open after 14:00, peaking around 15:00.",
+      "typical_hours": "Daytime/afternoon trade (stalls open progressively after 14:00 CST, peak trade around 15:00 CST: avoid arriving at 09:00-10:00; confirm posted hours and 4F walk-in access on site).",
+      "metro": {
+        "station_en": "Huaqiang South",
+        "station_zh": "华强南",
+        "lines": [
+          "Line 7",
+          "Line 11",
+          "Line 1"
+        ],
+        "exit": "Exit F (Huaqiang South, Lines 7 & 11)",
+        "exit_confirmed": true,
+        "walk_note": "Exit F at Huaqiang South station (Lines 7 & 11) is ~200 m walk to Feiyang Times Building; Huaqiang Road (Line 1, Exit A) is ~600 m north-west across Shennan Road."
+      },
+      "guide_url": "https://huaqiangbeimap.com/huaqiangbei-second-hand-iphone",
+      "cautions": [
+        "Do NOT arrive in the morning: Feiyang stalls stay shuttered until ~14:00 and peak around 15:00.",
+        "May 2025 Financial Times reporting traced locked/stolen Western iPhones alongside legitimate trade-ins on 4F; confirm 4F casual walk-in access on arrival.",
+        "Mandatory 5 checks before paying: live Find My sign-out & full erase (Activation Lock check), *#06# IMEI 3-way match, 'No SIM restrictions' Carrier Lock, Parts/Battery Health (note mainland iPhones lack eSIM), and Apple serial check. Walk away from any stall claiming '100% brand-new genuine Apple parts'."
+      ],
+      "kw": "feiyang huaqiangnan apple iphone ipad macbook used second hand refurbished activation lock esim repairparts 飞扬 华强南 二手苹果"
+    },
+    {
+      "id": "newasia",
+      "order": 9,
+      "en": "New Asia Electronics Mall",
+      "zh": "新亚洲电子商城",
+      "alt": "Zhonghang Rd 8 & 18 (Phase 1 & 2)",
+      "amap_zh": "新亚洲电子商城",
+      "amap_market_zh": "新亚洲电子商城",
+      "cats": [
+        "components",
+        "modules",
+        "ai_robots"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Verified core B2B IC, passive component and full-BOM kitting ('配单') mall on Zhonghang Road (Phases 1 & 2, 1F-4F), designated in Futian's official plan to add a Robot Parts Trading Center.",
+      "floors": "Phase 1 (Zhonghang Rd 8) & Phase 2 (Zhonghang Rd 18), 1F-4F podium (~16,000+ m²): active B2B IC chips, resistors, capacitors, connectors & one-stop BOM kitting counters, plus Futian's planned Robot Parts Trading Center (confirm 2F-4F sub-zone signage on site).",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang North / Huaqiang Road",
+        "station_zh": "华强北 / 华强路",
+        "lines": [
+          "Line 1",
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Not confirmed",
+        "exit_confirmed": false,
+        "walk_note": "West side along Zhonghang Road (8 & 18), one block west of Huaqiang North Road. Exact fastest metro exit letter is not yet field-measured: paste 新亚洲电子商城 into Amap."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-newasia",
+      "cautions": [
+        "B2B trade-oriented component mall: watch carefully for sanded/remarked ('磨码重打标') pulled ICs on high-value chips, require written part condition on WeChat, and avoid advance-payment traps."
+      ],
+      "kw": "newasia xinyazhou zhonghang components resistor capacitor ic chip connector bom kitting smd smt robotparts 新亚洲 中航路 配单 元器件"
+    },
+    {
+      "id": "duhui",
+      "order": 10,
+      "en": "Duhui Electronics City",
+      "zh": "都会电子城",
+      "alt": "Duhui 100 Podium · Zhonghang Rd 2",
+      "amap_zh": "都会电子城",
+      "amap_market_zh": "都会电子城",
+      "cats": [
+        "components",
+        "tools"
+      ],
+      "conf": "ok",
+      "confidence_label": "Well documented",
+      "last_checked": "2026-12-17",
+      "sells": "Verified B2B IC, connector, test-instrument and soldering/tooling market occupying floors 1F-4F of the Duhui 100 podium at Zhonghang Road 2, forming the west-side component corridor alongside New Asia.",
+      "floors": "1F-4F podium of Duhui 100 Building (Zhonghang Rd 2, immediately south of New Asia; upper tower holds IC trading offices). Active 1A/1C spot IC & connector counters, multimeters, oscilloscopes & bench supplies (older sources listed 2F-3F PC repair; confirm current 2F-4F board on site).",
+      "typical_hours": "Daytime trade (weekday 10:30-18:00 CST best window; arrive late morning when stalls are fully open: exact entrance hours vary and are not published remotely, confirm posted hours on site).",
+      "metro": {
+        "station_en": "Huaqiang Road / Huaqiang North",
+        "station_zh": "华强路 / 华强北",
+        "lines": [
+          "Line 1",
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Not confirmed",
+        "exit_confirmed": false,
+        "walk_note": "Zhonghang Road 2 (west of Huaqiang Electronics World, north of Huaqiang Road Line 1). Exact exit letter & walk minutes are not yet field-measured: paste 都会电子城 into Amap."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-duhui",
+      "cautions": [
+        "Primarily serves B2B IC spot buyers and instrument/tool shoppers; inspect IC markings under magnification to avoid remarked chips and confirm 2F-4F layout on the lobby board."
+      ],
+      "kw": "duhui duhui100 zhonghang components resistor capacitor ic chip connector instrument multimeter oscilloscope tooling 都会 都会100 仪器"
+    }
+  ],
+  "non_electronics_warnings": [
+    {
+      "id": "mingtong",
+      "order": 11,
+      "en": "Mingtong Digital City (Pivoted to Cosmetics)",
+      "zh": "明通数码城",
+      "alt": "Now Mingtong Cosmetics Market 明通化妆品市场",
+      "amap_zh": "明通数码城",
+      "amap_market_zh": "明通化妆品市场",
+      "cats": [],
+      "conf": "pivoted",
+      "confidence_label": "Pivoted to Cosmetics (Not Electronics)",
+      "last_checked": "2026-12-17",
+      "sells": "NON-ELECTRONICS WARNING: Pivoted in 2017-2018 from mobile phones/accessories into Shenzhen's largest imported cosmetics & skincare wholesale mall (plus imported snacks on B-wing 3F). Outdated blogs still mislabel it as a phone-parts market.",
+      "floors": "Cosmetics & beauty wholesale across main wings (not an electronics market). For phone cases, screen protectors & Bluetooth earbuds, go to Longsheng Accessories City (龙胜配件城), Yuanwang Digital Mall 1F (远望数码城), or Baohua / SEG Communication (宝华大厦) instead.",
+      "typical_hours": "Cosmetics wholesale daytime hours (not an electronics destination: skip if sourcing tech or phone parts).",
+      "metro": {
+        "station_en": "Huaqiang North",
+        "station_zh": "华强北",
+        "lines": [
+          "Line 2",
+          "Line 7"
+        ],
+        "exit": "Not confirmed",
+        "exit_confirmed": false,
+        "walk_note": "North-east corner near Zhenhua Road & Huafa North Road; exact metro exit not confirmed (do not walk here for electronics)."
+      },
+      "guide_url": "https://huaqiangbeimap.com/#b-mingtong",
+      "cautions": [
+        "Pivoted to imported cosmetics in 2017-2018: do NOT make the walk here for phone accessories or electronics.",
+        "Redirect: visit Longsheng Accessories City (Huaqiang North Exit E1/E2) or Baohua Building / SEG Communication (Line 1 Exit A / Line 2&7 Exit D1) for mobile accessories."
+      ],
+      "kw": "mingtong mingtongshumacheng cosmetics makeup beauty skincare 明通 明通数码城 明通化妆品 美妆 化妆品"
+    }
+  ]
+}
